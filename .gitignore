@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+# 환경 변수와 키 파일 숨기기
+.env
+*.json

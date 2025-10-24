@@ -1,0 +1,11 @@
+fastapi==0.119.0
+openai==2.6.0
+packaging==25.0
+postgrest==2.22.0
+pydantic==2.12.2
+python-dotenv==1.1.1
+realtime==2.22.0
+storage3==2.22.0
+StrEnum==0.4.15
+supabase==2.22.0
+uvicorn==0.37.0
